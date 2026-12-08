@@ -51,7 +51,9 @@ jobs:
             echo "value=$INPUT_VERSION" >> "$GITHUB_OUTPUT"
             echo "skip_minver=true" >> "$GITHUB_OUTPUT"
           else
-            component=$(jq -er '.packages["."].component' release-please-config.json)
+            config=.github/release-please-config.json
+            [ -f "$config" ] || config=release-please-config.json
+            component=$(jq -er '.packages["."].component' "$config")
             echo "value=$(dotnet tool run minver -- --tag-prefix="${component}@v")" >> "$GITHUB_OUTPUT"
             echo "skip_minver=false" >> "$GITHUB_OUTPUT"
           fi
