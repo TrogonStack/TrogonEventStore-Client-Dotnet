@@ -32,7 +32,7 @@
   "dependencies": {
     "@rollup/plugin-alias": "^3.1.9",
     "@vuelidate/core": "^2.0.3",
-    "@vuepress/bundler-vite": "2.0.0-rc.19",
+    "@vuepress/bundler-vite": "2.0.0-rc.33",
     "vuepress-theme-hope": "^2.0.0-rc.71",
     "sass-loader": "^15.0.0",
     "vue": "^3.4.30",
