@@ -25,7 +25,7 @@
     "stylus": "^0.56.0",
     "tsconfig-vuepress": "^4.5.0",
     "typescript": "^5.5.3",
-    "vite-plugin-vue-devtools": "^7.3.6",
+    "vite-plugin-vue-devtools": "^8.2.1",
     "@vuepress/plugin-search": "^2.0.0-rc.74",
     "@mdit/plugin-dl": "^0.13.0"
   },
