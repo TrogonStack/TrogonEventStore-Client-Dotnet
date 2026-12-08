@@ -17,7 +17,7 @@
         <PackageTags>trogoneventstore eventstore client grpc</PackageTags>
         <Authors>Straw Hat, LLC</Authors>
         <Copyright>Copyright 2011-2025 Kurrent, Inc; Copyright 2026 Straw Hat, LLC</Copyright>
-        <MinVerTagPrefix>v</MinVerTagPrefix>
+        <MinVerTagPrefix>TrogonEventStore.Client@v</MinVerTagPrefix>
         <RepositoryUrl>https://github.com/TrogonStack/TrogonEventStore-Client-Dotnet</RepositoryUrl>
         <RepositoryType>git</RepositoryType>
     </PropertyGroup>

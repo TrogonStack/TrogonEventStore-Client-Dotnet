@@ -3,7 +3,7 @@ name: Publish
 on:
   push:
     tags:
-      - "v*"
+      - "TrogonEventStore.Client@v*"
   workflow_dispatch:
     inputs:
       ref:
@@ -51,7 +51,8 @@ jobs:
             echo "value=$INPUT_VERSION" >> "$GITHUB_OUTPUT"
             echo "skip_minver=true" >> "$GITHUB_OUTPUT"
           else
-            echo "value=$(dotnet tool run minver -- --tag-prefix=v)" >> "$GITHUB_OUTPUT"
+            component=$(jq -er '.packages["."].component' release-please-config.json)
+            echo "value=$(dotnet tool run minver -- --tag-prefix="${component}@v")" >> "$GITHUB_OUTPUT"
             echo "skip_minver=false" >> "$GITHUB_OUTPUT"
           fi
       - name: Pack
