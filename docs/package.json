@@ -30,7 +30,7 @@
     "@mdit/plugin-dl": "^0.13.0"
   },
   "dependencies": {
-    "@rollup/plugin-alias": "^3.1.9",
+    "@rollup/plugin-alias": "^6.1.0",
     "@vuelidate/core": "^2.0.3",
     "@vuepress/bundler-vite": "2.0.0-rc.33",
     "vuepress-theme-hope": "^2.0.0-rc.71",
