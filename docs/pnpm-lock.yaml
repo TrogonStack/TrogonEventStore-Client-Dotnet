@@ -52,8 +52,8 @@ importers:
         specifier: ^7.24.7
         version: 7.24.7(@babel/core@7.25.2)
       '@mdit/plugin-dl':
-        specifier: ^0.13.0
-        version: 0.13.0(markdown-it@14.1.0)
+        specifier: ^0.23.2
+        version: 0.23.2(markdown-it@14.1.0)
       '@types/fs-extra':
         specifier: ^11.0.4
         version: 11.0.4
@@ -1142,9 +1142,9 @@ packages:
       markdown-it:
         optional: true
 
-  '@mdit/plugin-dl@0.13.0':
-    resolution: {integrity: sha512-6IC+82oDrXqxQ0Tg6ifTw70HoFk5hI/e9qQgmH5PAu8igTSWLOCSV1RfQc3bYEBKoSZGYnrjs/PtgJHgRLSgZQ==}
-    engines: {node: '>= 18'}
+  '@mdit/plugin-dl@0.23.2':
+    resolution: {integrity: sha512-yU8RbAEJLpp4JegMfH607vxW1LB+cW0fSpGVb4jSRZcE1tnvXokzTS5XMlbXF2AdTGuVOs+CyTBwwRuOw0MS3w==}
+    engines: {node: '>= 20'}
     peerDependencies:
       markdown-it: ^14.1.0
     peerDependenciesMeta:
@@ -6485,7 +6485,7 @@ snapshots:
     optionalDependencies:
       markdown-it: 14.1.0
 
-  '@mdit/plugin-dl@0.13.0(markdown-it@14.1.0)':
+  '@mdit/plugin-dl@0.23.2(markdown-it@14.1.0)':
     dependencies:
       '@types/markdown-it': 14.1.2
     optionalDependencies:

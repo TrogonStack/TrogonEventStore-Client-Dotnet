@@ -27,7 +27,7 @@
     "typescript": "^5.5.3",
     "vite-plugin-vue-devtools": "^7.3.6",
     "@vuepress/plugin-search": "^2.0.0-rc.74",
-    "@mdit/plugin-dl": "^0.13.0"
+    "@mdit/plugin-dl": "^0.23.2"
   },
   "dependencies": {
     "@rollup/plugin-alias": "^3.1.9",
