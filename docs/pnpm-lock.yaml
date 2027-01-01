@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@rollup/plugin-alias':
-        specifier: ^3.1.9
-        version: 3.1.9(rollup@4.34.6)
+        specifier: ^6.1.0
+        version: 6.1.0(rollup@4.34.6)
       '@vuelidate/core':
         specifier: ^2.0.3
         version: 2.0.3(vue@3.4.31(typescript@5.5.3))
@@ -1636,11 +1636,14 @@ packages:
   '@rolldown/pluginutils@1.1.1':
     resolution: {integrity: sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==}
 
-  '@rollup/plugin-alias@3.1.9':
-    resolution: {integrity: sha512-QI5fsEvm9bDzt32k39wpOwZhVzRcL5ydcffUHMyLVaVaLeC70I8TJZ17F1z1eMoLu4E/UOcH9BWVkKpIKdrfiw==}
-    engines: {node: '>=8.0.0'}
+  '@rollup/plugin-alias@6.1.0':
+    resolution: {integrity: sha512-+h2c23iC1a6VOaEdRo0TmRy6KPGee7Az/zT87f+51+5cSQ5amcDEcUFOpLuWyxgtFxVim55edNe4WnrWrRFMnA==}
+    engines: {node: '>=20.19.0'}
     peerDependencies:
-      rollup: ^1.20.0||^2.0.0
+      rollup: ^4.0.0||^5.0.0
+    peerDependenciesMeta:
+      rollup:
+        optional: true
 
   '@rollup/pluginutils@5.1.0':
     resolution: {integrity: sha512-XTIWOPPcpvyKI6L1NHo0lFlCyznUEyPmPY1mc3KpPVDYulHSTvyeLNVW00QTLIAFNhR3kYnJTQHeGqU4M3n09g==}
@@ -6813,10 +6816,9 @@ snapshots:
 
   '@rolldown/pluginutils@1.1.1': {}
 
-  '@rollup/plugin-alias@3.1.9(rollup@4.34.6)':
-    dependencies:
+  '@rollup/plugin-alias@6.1.0(rollup@4.34.6)':
+    optionalDependencies:
       rollup: 4.34.6
-      slash: 3.0.0
 
   '@rollup/pluginutils@5.1.0(rollup@4.34.6)':
     dependencies:
@@ -10223,6 +10225,7 @@ snapshots:
       '@rollup/rollup-win32-ia32-msvc': 4.34.6
       '@rollup/rollup-win32-x64-msvc': 4.34.6
       fsevents: 2.3.3
+    optional: true
 
   roughjs@4.6.6:
     dependencies:
